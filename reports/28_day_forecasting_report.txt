@@ -1,0 +1,80 @@
+
+===========================================================================
+STOCKPILOT AI - 28 DAY DEMAND FORECASTING REPORT
+===========================================================================
+
+MODEL
+LightGBM Regressor
+Recursive forecasting strategy
+
+FORECAST PERIOD
+Start date: 2016-04-25
+End date  : 2016-05-22
+Horizon   : 28 days
+
+DATA SUMMARY
+Products              : 3,049
+Stores                : 10
+Product-store pairs   : 30,490
+Forecast records      : 853,720
+
+DEMAND FORECAST
+28-day total demand   : 1,191,419.00
+First 7-day demand    : 299,629.19
+Average daily demand  : 1.3956
+
+WEEKLY FORECAST
+forecast_week
+1    299629.18750
+2    315586.71875
+3    300116.09375
+4    276087.00000
+
+DAILY FORECAST
+forecast_date
+2016-04-25    38274.617188
+2016-04-26    38714.687500
+2016-04-27    38472.750000
+2016-04-28    38581.050781
+2016-04-29    42221.238281
+2016-04-30    50674.519531
+2016-05-01    52690.328125
+2016-05-02    43358.957031
+2016-05-03    42327.214844
+2016-05-04    41155.394531
+2016-05-05    41005.144531
+2016-05-06    43857.503906
+2016-05-07    52382.652344
+2016-05-08    51499.859375
+2016-05-09    41565.703125
+2016-05-10    39903.480469
+2016-05-11    39310.816406
+2016-05-12    39194.851562
+2016-05-13    41767.921875
+2016-05-14    49527.550781
+2016-05-15    48845.769531
+2016-05-16    38314.839844
+2016-05-17    36563.746094
+2016-05-18    36036.074219
+2016-05-19    35789.433594
+2016-05-20    38499.207031
+2016-05-21    45934.636719
+2016-05-22    44949.066406
+
+MISSING FUTURE PRICES
+0
+
+VALIDATION CHECKS
+
+All 28 forecast dates generated: PASS
+All product-store combinations forecast: PASS
+No missing predictions: PASS
+No negative predictions: PASS
+No duplicate product-store-date rows: PASS
+Forecast output file exists: PASS
+Forecast total is valid: PASS
+
+OVERALL STATUS: ALL CHECKS PASSED
+
+OUTPUT FILE
+D:\StockPilot-AI\data\processed\demand_forecasts_v1\28_day_demand_forecasts.parquet

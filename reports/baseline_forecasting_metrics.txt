@@ -1,0 +1,53 @@
+
+===========================================================================
+STOCKPILOT AI - BASELINE FORECASTING VALIDATION REPORT
+===========================================================================
+
+MODEL
+Seasonal Naive Baseline
+
+FORECASTING STRATEGY
+Weekly seasonal naive forecasting.
+Each 28-day evaluation block uses actual sales from the
+corresponding weekdays in the preceding 7 days.
+
+EVALUATION DESIGN
+Test start date : 2015-10-01
+Block size      : 28 days
+Evaluation      : Rolling-origin, 28-day blocks
+
+DATA SUMMARY
+Test rows          : 6,311,430
+Prediction rows    : 6,311,430
+Unique products    : 3,049
+Unique stores      : 10
+Actual units       : 8,239,296
+Predicted units    : 8,295,177
+Missing predictions: 0
+
+FORECASTING METRICS
+MAE  : 1.210375
+RMSE : 2.926310
+WAPE : 92.716647%
+MAPE : 85.973632%
+
+BLOCK-WISE PERFORMANCE
+
+Block 0 | 2015-10-01 to 2015-10-28 | Rows: 853,720 | MAE: 1.183491 | WAPE: 89.259401%
+Block 1 | 2015-10-29 to 2015-11-25 | Rows: 853,720 | MAE: 1.157681 | WAPE: 91.917362%
+Block 2 | 2015-11-26 to 2015-12-23 | Rows: 853,720 | MAE: 1.181538 | WAPE: 97.702871%
+Block 3 | 2015-12-24 to 2016-01-20 | Rows: 853,720 | MAE: 1.219660 | WAPE: 100.773477%
+Block 4 | 2016-01-21 to 2016-02-17 | Rows: 853,720 | MAE: 1.200056 | WAPE: 89.047116%
+Block 5 | 2016-02-18 to 2016-03-16 | Rows: 853,720 | MAE: 1.274196 | WAPE: 92.488720%
+Block 6 | 2016-03-17 to 2016-04-13 | Rows: 853,720 | MAE: 1.247301 | WAPE: 90.613470%
+Block 7 | 2016-04-14 to 2016-04-24 | Rows: 335,390 | MAE: 1.232529 | WAPE: 88.975224%
+
+VALIDATION CHECKS
+
+Prediction row count matches test data: PASS
+No missing predictions: PASS
+Actual units match test data: PASS
+Output file exists: PASS
+At least one prediction generated: PASS
+
+OVERALL STATUS: ALL CHECKS PASSED

@@ -1,0 +1,52 @@
+
+===========================================================================
+STOCKPILOT AI - INVENTORY RECOMMENDATION REPORT
+===========================================================================
+
+MODEL
+LightGBM Demand Forecast + Inventory Intelligence
+
+IMPORTANT DATA LIMITATION
+Actual inventory and supplier lead-time information are not
+available in the M5 dataset. Inventory quantities and lead
+time are simulated demonstration assumptions.
+
+ASSUMPTIONS
+Supplier lead time       : 7 days
+Review period            : 14 days
+Service level            : 95%
+Simulated stock coverage : 3-21 days
+Random seed              : 42
+
+PRODUCT-STORE SUMMARY
+Total pairs              : 30,490
+Reorder now              : 8,049
+Monitor                  : 22,441
+Healthy                  : 0
+
+REORDER SUMMARY
+Total suggested reorder quantity: 420,364
+
+ABC CLASSIFICATION
+Category A: 13,563
+Category B: 9,787
+Category C: 7,140
+
+ABC categories are based on cumulative forecast revenue:
+A = first 80%, B = next 15%, C = remaining 5%.
+
+VALIDATION CHECKS
+
+All product-store pairs generated: PASS
+No duplicate product-store records: PASS
+No missing reorder quantities: PASS
+No negative reorder quantities: PASS
+No negative simulated inventory: PASS
+All ABC categories valid: PASS
+All inventory statuses valid: PASS
+Output file exists: PASS
+
+OVERALL STATUS: ALL CHECKS PASSED
+
+OUTPUT FILE
+D:\StockPilot-AI\data\processed\inventory_recommendations_v1\inventory_recommendations.parquet

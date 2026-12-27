@@ -1,0 +1,39 @@
+STOCKPILOT AI - FINAL PROJECT VALIDATION
+=================================================================
+Folder: data/raw: PASS
+Folder: data/processed: PASS
+Folder: notebooks: PASS
+Folder: src: PASS
+Folder: database: PASS
+Folder: models: PASS
+Folder: app: PASS
+Folder: reports: PASS
+Clean calendar: PASS
+Calendar mapping: PASS
+Product-store master: PASS
+Daily sales Parquet dataset: PASS
+Integrated dataset success marker: PASS
+Forecasting features: PASS (58,327,370 rows)
+Training dataset: PASS (45,582,550 rows)
+Validation dataset: PASS (5,579,670 rows)
+Test dataset: PASS (6,311,430 rows)
+Baseline predictions: PASS (6,311,430 rows)
+Trained LightGBM model: PASS
+LightGBM test predictions: PASS (6,311,430 rows)
+28-day demand forecasts: PASS (853,720 rows)
+Inventory recommendations: PASS (30,490 rows)
+Streamlit dashboard: PASS
+Report: integrated_dataset_validation.txt: PASS
+Report: forecasting_features_validation.txt: PASS
+Report: forecasting_training_data_validation.txt: PASS
+Report: baseline_forecasting_metrics.txt: PASS
+Report: lightgbm_training_report.txt: PASS
+Report: lightgbm_test_evaluation.txt: PASS
+Report: 28_day_forecasting_report.txt: PASS
+Report: inventory_recommendation_report.txt: PASS
+
+TOTAL CHECKS: 32
+PASSED: 32
+FAILED: 0
+
+FINAL STATUS: ALL CHECKS PASSED

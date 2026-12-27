@@ -1,0 +1,264 @@
+
+==============================================================================================================
+OVERALL DATA SUMMARY
+==============================================================================================================
+Total records                 : 44,545,890
+Total units sold              : 52,088,177
+Unique products               : 3,049
+Unique stores                 : 10
+Selling dates                 : 1,461
+
+==============================================================================================================
+PRODUCT-STORE SALES AGGREGATION
+==============================================================================================================
+
+PRODUCT-STORE AGGREGATION VALIDATION
+--------------------------------------------------------------------------------------------------------------
+Combinations | Products | Stores | Total Units | Min Days | Max Days
+--------------------------------------------------------------------------------------------------------------
+30490 | 3049 | 10 | 52088177 | 1461 | 1461
+
+==============================================================================================================
+TOP 5 PRODUCTS IN EACH STORE
+==============================================================================================================
+
+TOP 5 PRODUCTS IN EACH STORE
+--------------------------------------------------------------------------------------------------------------
+Store | Rank | Product | Category | Total Units | Avg Daily Units
+--------------------------------------------------------------------------------------------------------------
+CA_1 | 1 | FOODS_3_090 | FOODS | 107341 | 73.4709
+CA_1 | 2 | FOODS_3_586 | FOODS | 67481 | 46.1882
+CA_1 | 3 | FOODS_3_252 | FOODS | 61121 | 41.835
+CA_1 | 4 | FOODS_3_120 | FOODS | 57838 | 39.588
+CA_1 | 5 | FOODS_3_808 | FOODS | 39704 | 27.1759
+CA_2 | 1 | FOODS_3_586 | FOODS | 48589 | 33.2574
+CA_2 | 2 | FOODS_3_090 | FOODS | 44623 | 30.5428
+CA_2 | 3 | FOODS_3_252 | FOODS | 44522 | 30.4736
+CA_2 | 4 | FOODS_3_555 | FOODS | 23613 | 16.1622
+CA_2 | 5 | FOODS_1_218 | FOODS | 22915 | 15.6845
+CA_3 | 1 | FOODS_3_090 | FOODS | 210407 | 144.0157
+CA_3 | 2 | FOODS_3_586 | FOODS | 104431 | 71.4791
+CA_3 | 3 | FOODS_3_120 | FOODS | 81776 | 55.9726
+CA_3 | 4 | FOODS_3_541 | FOODS | 64855 | 44.3908
+CA_3 | 5 | FOODS_3_252 | FOODS | 63660 | 43.5729
+CA_4 | 1 | FOODS_3_090 | FOODS | 43381 | 29.6927
+CA_4 | 2 | FOODS_3_586 | FOODS | 25952 | 17.7632
+CA_4 | 3 | FOODS_3_252 | FOODS | 18698 | 12.7981
+CA_4 | 4 | FOODS_3_808 | FOODS | 17602 | 12.0479
+CA_4 | 5 | FOODS_3_635 | FOODS | 16104 | 11.0226
+TX_1 | 1 | FOODS_3_586 | FOODS | 83126 | 56.8966
+TX_1 | 2 | FOODS_3_090 | FOODS | 77782 | 53.2389
+TX_1 | 3 | FOODS_3_555 | FOODS | 49291 | 33.7379
+TX_1 | 4 | FOODS_3_252 | FOODS | 40902 | 27.9959
+TX_1 | 5 | FOODS_3_587 | FOODS | 37008 | 25.3306
+TX_2 | 1 | FOODS_3_586 | FOODS | 146871 | 100.5277
+TX_2 | 2 | FOODS_3_090 | FOODS | 100540 | 68.8159
+TX_2 | 3 | FOODS_3_252 | FOODS | 88027 | 60.2512
+TX_2 | 4 | FOODS_3_555 | FOODS | 71440 | 48.898
+TX_2 | 5 | FOODS_3_377 | FOODS | 45572 | 31.1923
+TX_3 | 1 | FOODS_3_586 | FOODS | 108665 | 74.3771
+TX_3 | 2 | FOODS_3_090 | FOODS | 94946 | 64.987
+TX_3 | 3 | FOODS_3_252 | FOODS | 62757 | 42.9548
+TX_3 | 4 | FOODS_3_377 | FOODS | 56746 | 38.8405
+TX_3 | 5 | FOODS_3_555 | FOODS | 53797 | 36.822
+WI_1 | 1 | FOODS_3_226 | FOODS | 62995 | 43.1177
+WI_1 | 2 | FOODS_3_694 | FOODS | 31773 | 21.7474
+WI_1 | 3 | FOODS_3_090 | FOODS | 29789 | 20.3895
+WI_1 | 4 | FOODS_3_586 | FOODS | 25064 | 17.1554
+WI_1 | 5 | FOODS_3_714 | FOODS | 24886 | 17.0335
+WI_2 | 1 | FOODS_3_226 | FOODS | 56811 | 38.885
+WI_2 | 2 | FOODS_3_694 | FOODS | 46439 | 31.7858
+WI_2 | 3 | FOODS_3_007 | FOODS | 45633 | 31.2341
+WI_2 | 4 | FOODS_2_360 | FOODS | 39906 | 27.3142
+WI_2 | 5 | FOODS_3_234 | FOODS | 39732 | 27.1951
+WI_3 | 1 | FOODS_3_090 | FOODS | 99987 | 68.4374
+WI_3 | 2 | FOODS_3_226 | FOODS | 77398 | 52.976
+WI_3 | 3 | FOODS_3_694 | FOODS | 65227 | 44.6454
+WI_3 | 4 | FOODS_3_586 | FOODS | 61249 | 41.9227
+WI_3 | 5 | FOODS_3_318 | FOODS | 44610 | 30.5339
+
+==============================================================================================================
+BOTTOM 5 POSITIVE-SELLING PRODUCTS IN EACH STORE
+==============================================================================================================
+
+BOTTOM 5 POSITIVE-SELLING PRODUCTS IN EACH STORE
+--------------------------------------------------------------------------------------------------------------
+Store | Rank | Product | Category | Total Units | Avg Daily Units
+--------------------------------------------------------------------------------------------------------------
+CA_1 | 1 | FOODS_2_209 | FOODS | 1 | 0.0007
+CA_1 | 2 | HOBBIES_1_026 | HOBBIES | 4 | 0.0027
+CA_1 | 3 | FOODS_2_117 | FOODS | 8 | 0.0055
+CA_1 | 4 | HOUSEHOLD_1_378 | HOUSEHOLD | 12 | 0.0082
+CA_1 | 5 | FOODS_3_350 | FOODS | 16 | 0.011
+CA_2 | 1 | FOODS_2_117 | FOODS | 1 | 0.0007
+CA_2 | 2 | FOODS_2_209 | FOODS | 1 | 0.0007
+CA_2 | 3 | FOODS_2_256 | FOODS | 1 | 0.0007
+CA_2 | 4 | FOODS_2_005 | FOODS | 9 | 0.0062
+CA_2 | 5 | FOODS_2_006 | FOODS | 11 | 0.0075
+CA_3 | 1 | HOUSEHOLD_1_020 | HOUSEHOLD | 1 | 0.0007
+CA_3 | 2 | FOODS_2_209 | FOODS | 4 | 0.0027
+CA_3 | 3 | HOUSEHOLD_1_032 | HOUSEHOLD | 4 | 0.0027
+CA_3 | 4 | FOODS_2_117 | FOODS | 6 | 0.0041
+CA_3 | 5 | HOUSEHOLD_1_386 | HOUSEHOLD | 6 | 0.0041
+CA_4 | 1 | FOODS_2_117 | FOODS | 2 | 0.0014
+CA_4 | 2 | FOODS_2_209 | FOODS | 2 | 0.0014
+CA_4 | 3 | FOODS_2_256 | FOODS | 2 | 0.0014
+CA_4 | 4 | FOODS_3_827 | FOODS | 3 | 0.0021
+CA_4 | 5 | HOBBIES_1_006 | HOBBIES | 8 | 0.0055
+TX_1 | 1 | HOUSEHOLD_1_032 | HOUSEHOLD | 1 | 0.0007
+TX_1 | 2 | HOUSEHOLD_1_020 | HOUSEHOLD | 4 | 0.0027
+TX_1 | 3 | HOUSEHOLD_1_423 | HOUSEHOLD | 13 | 0.0089
+TX_1 | 4 | FOODS_2_379 | FOODS | 15 | 0.0103
+TX_1 | 5 | HOBBIES_2_056 | HOBBIES | 15 | 0.0103
+TX_2 | 1 | FOODS_2_117 | FOODS | 10 | 0.0068
+TX_2 | 2 | FOODS_2_209 | FOODS | 11 | 0.0075
+TX_2 | 3 | HOUSEHOLD_1_378 | HOUSEHOLD | 28 | 0.0192
+TX_2 | 4 | FOODS_2_379 | FOODS | 30 | 0.0205
+TX_2 | 5 | HOUSEHOLD_1_423 | HOUSEHOLD | 31 | 0.0212
+TX_3 | 1 | FOODS_2_310 | FOODS | 6 | 0.0041
+TX_3 | 2 | FOODS_2_259 | FOODS | 11 | 0.0075
+TX_3 | 3 | HOBBIES_2_056 | HOBBIES | 12 | 0.0082
+TX_3 | 4 | FOODS_2_107 | FOODS | 14 | 0.0096
+TX_3 | 5 | FOODS_2_071 | FOODS | 15 | 0.0103
+WI_1 | 1 | HOBBIES_1_402 | HOBBIES | 24 | 0.0164
+WI_1 | 2 | FOODS_2_248 | FOODS | 27 | 0.0185
+WI_1 | 3 | HOUSEHOLD_2_005 | HOUSEHOLD | 29 | 0.0198
+WI_1 | 4 | HOBBIES_2_012 | HOBBIES | 34 | 0.0233
+WI_1 | 5 | HOUSEHOLD_2_130 | HOUSEHOLD | 34 | 0.0233
+WI_2 | 1 | FOODS_2_057 | FOODS | 16 | 0.011
+WI_2 | 2 | HOUSEHOLD_2_130 | HOUSEHOLD | 18 | 0.0123
+WI_2 | 3 | FOODS_3_135 | FOODS | 23 | 0.0157
+WI_2 | 4 | HOBBIES_1_212 | HOBBIES | 23 | 0.0157
+WI_2 | 5 | HOUSEHOLD_2_101 | HOUSEHOLD | 23 | 0.0157
+WI_3 | 1 | FOODS_3_296 | FOODS | 2 | 0.0014
+WI_3 | 2 | HOBBIES_1_170 | HOBBIES | 8 | 0.0055
+WI_3 | 3 | HOUSEHOLD_1_402 | HOUSEHOLD | 13 | 0.0089
+WI_3 | 4 | HOBBIES_1_186 | HOBBIES | 18 | 0.0123
+WI_3 | 5 | HOUSEHOLD_2_414 | HOUSEHOLD | 19 | 0.013
+
+==============================================================================================================
+CATEGORY-WISE STORE PERFORMANCE
+==============================================================================================================
+
+CATEGORY-WISE STORE PERFORMANCE
+--------------------------------------------------------------------------------------------------------------
+Store | Category | Category Units | Store Sales Share %
+--------------------------------------------------------------------------------------------------------------
+CA_1 | FOODS | 4292678 | 70.03
+CA_1 | HOUSEHOLD | 1163242 | 18.98
+CA_1 | HOBBIES | 673846 | 10.99
+CA_2 | FOODS | 2659608 | 60.82
+CA_2 | HOUSEHOLD | 1237519 | 28.3
+CA_2 | HOBBIES | 475523 | 10.87
+CA_3 | FOODS | 5979744 | 66.88
+CA_3 | HOUSEHOLD | 2209837 | 24.72
+CA_3 | HOBBIES | 751067 | 8.4
+CA_4 | FOODS | 2247803 | 68.63
+CA_4 | HOUSEHOLD | 579861 | 17.7
+CA_4 | HOBBIES | 447574 | 13.67
+TX_1 | FOODS | 2961834 | 66.91
+TX_1 | HOUSEHOLD | 1130451 | 25.54
+TX_1 | HOBBIES | 334211 | 7.55
+TX_2 | FOODS | 3939645 | 69.2
+TX_2 | HOUSEHOLD | 1256277 | 22.07
+TX_2 | HOBBIES | 497187 | 8.73
+TX_3 | FOODS | 3239330 | 67.46
+TX_3 | HOUSEHOLD | 1146551 | 23.88
+TX_3 | HOBBIES | 416242 | 8.67
+WI_1 | FOODS | 2833639 | 67.87
+WI_1 | HOUSEHOLD | 842908 | 20.19
+WI_1 | HOBBIES | 498678 | 11.94
+WI_2 | FOODS | 3932535 | 72.98
+WI_2 | HOUSEHOLD | 1157088 | 21.47
+WI_2 | HOBBIES | 298636 | 5.54
+WI_3 | FOODS | 3574314 | 73.17
+WI_3 | HOUSEHOLD | 961416 | 19.68
+WI_3 | HOBBIES | 348933 | 7.14
+
+==============================================================================================================
+TOP 10 PRODUCTS ACROSS ALL STORES
+==============================================================================================================
+
+TOP 10 PRODUCTS ACROSS ALL STORES
+--------------------------------------------------------------------------------------------------------------
+Product | Category | Total Units | Stores With Sales | Avg Daily Units Per Store
+--------------------------------------------------------------------------------------------------------------
+FOODS_3_090 | FOODS | 836076 | 10 | 57.2263
+FOODS_3_586 | FOODS | 691253 | 10 | 47.3137
+FOODS_3_252 | FOODS | 430349 | 10 | 29.4558
+FOODS_3_555 | FOODS | 356319 | 10 | 24.3887
+FOODS_3_714 | FOODS | 302838 | 10 | 20.7281
+FOODS_3_694 | FOODS | 297261 | 10 | 20.3464
+FOODS_3_226 | FOODS | 287138 | 10 | 19.6535
+FOODS_3_587 | FOODS | 271144 | 10 | 18.5588
+FOODS_3_120 | FOODS | 256501 | 10 | 17.5565
+FOODS_3_723 | FOODS | 237225 | 10 | 16.2372
+
+==============================================================================================================
+PRODUCTS RANKED IN TOP 10 OF THE MOST STORES
+==============================================================================================================
+
+PRODUCTS WITH THE WIDEST TOP-10 STORE PRESENCE
+--------------------------------------------------------------------------------------------------------------
+Product | Stores In Top 10 | Average Rank
+--------------------------------------------------------------------------------------------------------------
+FOODS_3_090 | 9 | 1.67
+FOODS_3_586 | 9 | 2.0
+FOODS_3_252 | 7 | 3.43
+FOODS_3_555 | 7 | 5.86
+FOODS_3_714 | 7 | 7.0
+FOODS_3_587 | 5 | 6.6
+FOODS_3_694 | 4 | 3.75
+FOODS_3_808 | 4 | 5.5
+FOODS_3_202 | 4 | 8.5
+FOODS_3_226 | 3 | 1.33
+FOODS_3_120 | 3 | 4.67
+FOODS_3_635 | 3 | 7.0
+FOODS_3_541 | 3 | 7.33
+FOODS_3_377 | 2 | 4.5
+FOODS_1_218 | 2 | 6.0
+FOODS_3_491 | 2 | 6.5
+FOODS_2_360 | 2 | 7.0
+FOODS_3_030 | 2 | 7.5
+FOODS_3_318 | 2 | 7.5
+FOODS_3_080 | 2 | 8.0
+
+==============================================================================================================
+STORE PERFORMANCE COMPARISON
+==============================================================================================================
+
+STORE PERFORMANCE COMPARISON
+--------------------------------------------------------------------------------------------------------------
+Store | Total Units | Products | Avg Daily Units Per Product | Avg Store Daily Units
+--------------------------------------------------------------------------------------------------------------
+CA_3 | 8940648 | 3049 | 2.0071 | 6119.54
+CA_1 | 6129766 | 3049 | 1.3761 | 4195.6
+TX_2 | 5693109 | 3049 | 1.278 | 3896.72
+WI_2 | 5388259 | 3049 | 1.2096 | 3688.06
+WI_3 | 4884663 | 3049 | 1.0965 | 3343.37
+TX_3 | 4802123 | 3049 | 1.078 | 3286.87
+TX_1 | 4426496 | 3049 | 0.9937 | 3029.77
+CA_2 | 4372650 | 3049 | 0.9816 | 2992.92
+WI_1 | 4175225 | 3049 | 0.9373 | 2857.79
+CA_4 | 3275238 | 3049 | 0.7353 | 2241.78
+
+==============================================================================================================
+METHODOLOGY AND BUSINESS NOTES
+==============================================================================================================
+- The analysis uses complete calendar years 2012 through 2015.
+- 2012-2015 contains 1,461 calendar days.
+- Product-store sales are aggregated separately for every store.
+- Top and bottom rankings are calculated within each store.
+- Bottom rankings include only products with positive sales.
+- A product with zero sales is excluded from the bottom-five ranking.
+- Category sales share is calculated against the total sales of each store.
+- Stores with the same product assortment are compared using total units and daily averages.
+- Top-10 store presence counts the number of stores where a product ranks in that store's top 10.
+- Average rank is calculated only across stores where the product enters the top 10.
+- Products with strong sales in many stores may be useful candidates for broader inventory attention.
+- Sales performance does not confirm inventory availability or stockout status.
+- Observed sales can be influenced by demand, price, availability, and other factors.
+
+==============================================================================================================
+STORE AND PRODUCT PERFORMANCE COMPARISON COMPLETED
+==============================================================================================================

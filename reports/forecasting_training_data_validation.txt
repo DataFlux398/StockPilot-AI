@@ -1,0 +1,41 @@
+STOCKPILOT AI - TRAINING DATA VALIDATION
+=================================================================
+
+Source rows: 58,327,370
+Source units: 65,695,409
+
+TRAIN DATASET
+Rows: 45,582,550
+Units: 49,643,987
+Date range: 2011-02-26 to 2015-03-31
+
+VALIDATION DATASET
+Rows: 5,579,670
+Units: 7,077,443
+Date range: 2015-04-01 to 2015-09-30
+
+TEST DATASET
+Rows: 6,311,430
+Units: 8,239,296
+Date range: 2015-10-01 to 2016-04-24
+
+Combined rows: 57,473,650
+Combined units: 64,960,726
+
+train has records: PASS
+train date boundaries: PASS
+train has no missing targets: PASS
+train has complete features: PASS
+validation has records: PASS
+validation date boundaries: PASS
+validation has no missing targets: PASS
+validation has complete features: PASS
+test has records: PASS
+test date boundaries: PASS
+test has no missing targets: PASS
+test has complete features: PASS
+All three datasets generated: PASS
+Combined prepared rows are valid: PASS
+Combined sales totals are valid: PASS
+
+OVERALL RESULT: PASS

@@ -1,0 +1,55 @@
+===============================================================================================
+STOCKPILOT AI - PROMOTION AND EVENT IMPACT ANALYSIS
+===============================================================================================
+
+--- CALENDAR VALIDATION ---
+Total sales days             : 1,913
+Matched calendar days        : 1,913
+Unmatched calendar days      : 0
+
+--- EVENT DAY SUMMARY ---
+Event days                   : 154
+Non-event days               : 1,759
+
+--- EVENT VS NON-EVENT SALES ---
+Day Type                     Days        Total Units      Avg Daily Units
+Event Day                     154          5,028,893            32,655.15
+Non-Event Day               1,759         60,666,516            34,489.21
+
+--- EVENT TYPE ANALYSIS ---
+Event Type             Event Days      Avg Daily Units        Total Units
+Sporting                       16            35,796.06            572,737
+Cultural                       38            34,419.24          1,307,931
+Religious                      53            33,858.30          1,794,490
+National                       51            29,458.51          1,502,384
+
+--- TOP 15 EVENT NAMES ---
+Event Name                                Days      Avg Daily Units        Total Units
+LaborDay                                     5            42,154.60            210,773
+SuperBowl                                    6            40,924.00            245,544
+OrthodoxEaster                               5            38,408.40            192,042
+Father's day                                 5            37,748.40            188,742
+Easter                                       6            36,934.33            221,606
+Purim End                                    6            35,957.00            215,742
+Eid al-Fitr                                  5            35,267.60            176,338
+ColumbusDay                                  5            35,164.80            175,824
+VeteransDay                                  5            35,118.80            175,594
+Cinco De Mayo                                5            34,899.40            174,497
+Ramadan starts                               5            34,779.60            173,898
+EidAlAdha                                    5            34,504.00            172,520
+PresidentsDay                                6            34,446.33            206,678
+Mother's day                                 5            34,211.40            171,057
+IndependenceDay                              5            33,710.80            168,554
+
+--- KEY FINDINGS ---
+Event-day average sales difference: -5.32%
+Average sales were lower on event days.
+
+Note: Calendar events are not proof of promotional activity.
+Event-day averages are descriptive, not causal.
+Seasonality, weekdays, holidays and store conditions can influence sales.
+A date with two events can appear in both event-type and event-name analyses.
+
+===============================================================================================
+EVENT IMPACT ANALYSIS COMPLETED
+===============================================================================================

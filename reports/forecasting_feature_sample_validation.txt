@@ -1,0 +1,16 @@
+STOCKPILOT AI - FEATURE SAMPLE VALIDATION
+============================================================
+
+Product: FOODS_1_001
+Store: CA_1
+Sample rows: 1913
+
+Lag 1: PASS (0 mismatches)
+Lag 7: PASS (0 mismatches)
+Lag 14: PASS (0 mismatches)
+Lag 28: PASS (0 mismatches)
+Rolling mean 7: PASS (0 mismatches)
+Rolling mean 28: PASS (0 mismatches)
+Rolling std 28: PASS (0 mismatches)
+
+Overall result: PASS

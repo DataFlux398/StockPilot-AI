@@ -1,0 +1,76 @@
+====================================================================================================
+STOCKPILOT AI - ZERO SALES AND DEMAND INTERMITTENCY ANALYSIS
+====================================================================================================
+
+--- OVERALL SALES SUMMARY ---
+Total records               : 58,327,370
+Total units sold            : 65,695,409
+Zero-sales records          : 39,777,094
+Positive-sales records      : 18,550,276
+Zero-sales percentage       : 68.20%
+Unique products             : 3,049
+Unique stores               : 10
+Distinct selling dates      : 1,913
+
+--- CATEGORY-WISE ZERO SALES ANALYSIS ---
+Category           Combinations       Zero Days    Zero Sales %
+HOBBIES                   5,650       8,352,777          77.28%
+HOUSEHOLD                10,470      14,374,806          71.77%
+FOODS                    14,370      17,049,511          62.02%
+
+--- STORE-WISE ZERO SALES ANALYSIS ---
+Store           Combinations       Zero Days    Zero Sales %
+CA_4                   3,049       4,209,754          72.17%
+TX_1                   3,049       4,132,649          70.85%
+WI_2                   3,049       4,124,759          70.72%
+WI_3                   3,049       4,094,490          70.20%
+TX_3                   3,049       4,077,254          69.90%
+CA_2                   3,049       4,030,918          69.11%
+WI_1                   3,049       4,024,497          69.00%
+TX_2                   3,049       3,876,507          66.46%
+CA_1                   3,049       3,729,880          63.95%
+CA_3                   3,049       3,476,386          59.60%
+
+--- TOP 10 PRODUCT-STORE COMBINATIONS BY ZERO SALES ---
+Product                Store         Zero Days  Zero Sales %    Total Units
+HOUSEHOLD_1_020        CA_3              1,906        99.63%             10
+HOUSEHOLD_1_336        CA_3              1,903        99.48%             18
+FOODS_3_778            CA_2              1,903        99.48%             12
+HOBBIES_1_170          WI_3              1,900        99.32%             13
+HOUSEHOLD_1_073        CA_3              1,899        99.27%             19
+FOODS_2_071            TX_3              1,899        99.27%             16
+FOODS_2_057            WI_2              1,899        99.27%             16
+FOODS_3_135            WI_2              1,897        99.16%             31
+HOUSEHOLD_1_400        CA_4              1,897        99.16%             22
+HOUSEHOLD_1_512        CA_4              1,896        99.11%             20
+
+--- 10 MOST CONSISTENT PRODUCT-STORE COMBINATIONS ---
+Product                Store         Total Units    Zero Days    Avg Daily         CV
+FOODS_3_586            CA_3              134,386            5      70.2488     0.2531
+FOODS_3_226            WI_3               98,227            7      51.3471     0.2845
+FOODS_3_694            WI_3               85,633            7      44.7637     0.2904
+FOODS_3_377            TX_3               73,797            8      38.5766     0.3048
+FOODS_3_586            TX_2              192,835            8     100.8024     0.3063
+FOODS_3_555            CA_3               59,092            4      30.8897     0.3082
+FOODS_3_586            TX_3              150,122            7      78.4746     0.3205
+FOODS_3_586            TX_1              112,454           14      58.7841     0.3353
+FOODS_3_080            TX_2               40,302            8      21.0674     0.3451
+FOODS_3_080            CA_3               35,080            5      18.3377     0.3484
+
+--- DEMAND INTERMITTENCY CLASSIFICATION ---
+Pattern                Combinations      Total Units      Avg ADI   Avg CV Squared   Zero Sales %
+Lumpy                        29,013       46,145,998       6.7835           7.7572         70.92%
+Erratic                       1,211       12,811,267       1.2096           0.8527         17.04%
+Smooth                          266        6,738,144       1.0497           0.3240          4.53%
+
+--- KEY NOTES ---
+A zero-sales day means no units were recorded for a product-store-date.
+Zero sales do not necessarily mean inventory was unavailable.
+ADI measures the average interval between positive-demand days.
+CV squared measures relative variability in demand.
+Smooth, Intermittent, Erratic and Lumpy classifications use ADI/CV squared thresholds.
+The classification is exploratory and should be validated before operational use.
+
+====================================================================================================
+ZERO SALES ANALYSIS COMPLETED
+====================================================================================================

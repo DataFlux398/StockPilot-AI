@@ -1,0 +1,170 @@
+==============================================================================================================
+STOCKPILOT AI - CATEGORY-LEVEL SALES TRENDS ANALYSIS
+==============================================================================================================
+Total records                 : 44,545,890
+Total units sold              : 52,088,177
+Unique categories             : 3
+Unique products               : 3,049
+Unique stores                 : 10
+Selling days                  : 1,461
+
+OVERALL CATEGORY PERFORMANCE
+--------------------------------------------------------------------------------------------------------------
+Category | Products | Stores | Total Units | Sales Share % | Average Daily Units
+--------------------------------------------------------------------------------------------------------------
+FOODS | 1437 | 10 | 35,661,130 | 68.46 | 24408.71
+HOUSEHOLD | 1047 | 10 | 11,685,150 | 22.43 | 7998.05
+HOBBIES | 565 | 10 | 4,741,897 | 9.1 | 3245.65
+
+YEARLY CATEGORY SALES PERFORMANCE
+--------------------------------------------------------------------------------------------------------------
+Category | Year | Total Units | Selling Days | Average Daily Units
+--------------------------------------------------------------------------------------------------------------
+FOODS | 2012 | 8,660,268 | 366 | 23661.93
+HOUSEHOLD | 2012 | 2,441,732 | 366 | 6671.4
+HOBBIES | 2012 | 959,837 | 366 | 2622.51
+FOODS | 2013 | 8,991,482 | 365 | 24634.2
+HOUSEHOLD | 2013 | 2,936,212 | 365 | 8044.42
+HOBBIES | 2013 | 1,208,059 | 365 | 3309.75
+FOODS | 2014 | 8,995,525 | 365 | 24645.27
+HOUSEHOLD | 2014 | 2,910,405 | 365 | 7973.71
+HOBBIES | 2014 | 1,183,846 | 365 | 3243.41
+FOODS | 2015 | 9,013,855 | 365 | 24695.49
+HOUSEHOLD | 2015 | 3,396,801 | 365 | 9306.3
+HOBBIES | 2015 | 1,390,155 | 365 | 3808.64
+
+CATEGORY-WISE YEAR-OVER-YEAR GROWTH
+--------------------------------------------------------------------------------------------------------------
+Category | Year | Current Units | Previous Year Units | YoY Growth %
+--------------------------------------------------------------------------------------------------------------
+FOODS | 2012 | 8,660,268 | None | None
+FOODS | 2013 | 8,991,482 | 8660268 | 3.82
+FOODS | 2014 | 8,995,525 | 8991482 | 0.04
+FOODS | 2015 | 9,013,855 | 8995525 | 0.2
+HOBBIES | 2012 | 959,837 | None | None
+HOBBIES | 2013 | 1,208,059 | 959837 | 25.86
+HOBBIES | 2014 | 1,183,846 | 1208059 | -2.0
+HOBBIES | 2015 | 1,390,155 | 1183846 | 17.43
+HOUSEHOLD | 2012 | 2,441,732 | None | None
+HOUSEHOLD | 2013 | 2,936,212 | 2441732 | 20.25
+HOUSEHOLD | 2014 | 2,910,405 | 2936212 | -0.88
+HOUSEHOLD | 2015 | 3,396,801 | 2910405 | 16.71
+
+MONTHLY CATEGORY SALES TRENDS
+--------------------------------------------------------------------------------------------------------------
+Category | Month | Total Units | Selling Days | Average Daily Units
+--------------------------------------------------------------------------------------------------------------
+FOODS | January | 2,843,150 | 124 | 22928.63
+FOODS | February | 2,686,863 | 113 | 23777.55
+FOODS | March | 2,963,288 | 124 | 23897.48
+FOODS | April | 2,852,231 | 120 | 23768.59
+FOODS | May | 2,965,963 | 124 | 23919.06
+FOODS | June | 3,100,710 | 120 | 25839.25
+FOODS | July | 3,191,264 | 124 | 25736.0
+FOODS | August | 3,248,969 | 124 | 26201.36
+FOODS | September | 3,081,880 | 120 | 25682.33
+FOODS | October | 3,028,314 | 124 | 24421.89
+FOODS | November | 2,819,228 | 120 | 23493.57
+FOODS | December | 2,879,270 | 124 | 23219.92
+HOBBIES | January | 368,435 | 124 | 2971.25
+HOBBIES | February | 368,845 | 113 | 3264.12
+HOBBIES | March | 399,006 | 124 | 3217.79
+HOBBIES | April | 393,178 | 120 | 3276.48
+HOBBIES | May | 402,085 | 124 | 3242.62
+HOBBIES | June | 412,162 | 120 | 3434.68
+HOBBIES | July | 404,192 | 124 | 3259.61
+HOBBIES | August | 398,058 | 124 | 3210.15
+HOBBIES | September | 374,630 | 120 | 3121.92
+HOBBIES | October | 419,333 | 124 | 3381.72
+HOBBIES | November | 394,569 | 120 | 3288.07
+HOBBIES | December | 407,404 | 124 | 3285.52
+HOUSEHOLD | January | 830,477 | 124 | 6697.4
+HOUSEHOLD | February | 894,579 | 113 | 7916.63
+HOUSEHOLD | March | 985,603 | 124 | 7948.41
+HOUSEHOLD | April | 931,201 | 120 | 7760.01
+HOUSEHOLD | May | 950,487 | 124 | 7665.22
+HOUSEHOLD | June | 983,960 | 120 | 8199.67
+HOUSEHOLD | July | 1,028,699 | 124 | 8295.96
+HOUSEHOLD | August | 1,099,009 | 124 | 8862.98
+HOUSEHOLD | September | 1,051,696 | 120 | 8764.13
+HOUSEHOLD | October | 1,034,699 | 124 | 8344.35
+HOUSEHOLD | November | 956,740 | 120 | 7972.83
+HOUSEHOLD | December | 938,000 | 124 | 7564.52
+
+HIGHEST AND LOWEST SALES MONTH BY CATEGORY
+--------------------------------------------------------------------------------------------------------------
+Category | Highest Month | Highest Units | Lowest Month | Lowest Units
+--------------------------------------------------------------------------------------------------------------
+FOODS | August | 3,248,969 | February | 2,686,863
+HOBBIES | October | 419,333 | January | 368,435
+HOUSEHOLD | August | 1,099,009 | January | 830,477
+
+CATEGORY PERFORMANCE ACROSS STORES
+--------------------------------------------------------------------------------------------------------------
+Store | Category | Total Units | Average Daily Units | Rank
+--------------------------------------------------------------------------------------------------------------
+CA_1 | FOODS | 4,292,678 | 2938.18 | 1
+CA_1 | HOUSEHOLD | 1,163,242 | 796.2 | 2
+CA_1 | HOBBIES | 673,846 | 461.22 | 3
+CA_2 | FOODS | 2,659,608 | 1820.4 | 1
+CA_2 | HOUSEHOLD | 1,237,519 | 847.04 | 2
+CA_2 | HOBBIES | 475,523 | 325.48 | 3
+CA_3 | FOODS | 5,979,744 | 4092.91 | 1
+CA_3 | HOUSEHOLD | 2,209,837 | 1512.55 | 2
+CA_3 | HOBBIES | 751,067 | 514.08 | 3
+CA_4 | FOODS | 2,247,803 | 1538.54 | 1
+CA_4 | HOUSEHOLD | 579,861 | 396.89 | 2
+CA_4 | HOBBIES | 447,574 | 306.35 | 3
+TX_1 | FOODS | 2,961,834 | 2027.26 | 1
+TX_1 | HOUSEHOLD | 1,130,451 | 773.75 | 2
+TX_1 | HOBBIES | 334,211 | 228.75 | 3
+TX_2 | FOODS | 3,939,645 | 2696.54 | 1
+TX_2 | HOUSEHOLD | 1,256,277 | 859.87 | 2
+TX_2 | HOBBIES | 497,187 | 340.31 | 3
+TX_3 | FOODS | 3,239,330 | 2217.2 | 1
+TX_3 | HOUSEHOLD | 1,146,551 | 784.77 | 2
+TX_3 | HOBBIES | 416,242 | 284.9 | 3
+WI_1 | FOODS | 2,833,639 | 1939.52 | 1
+WI_1 | HOUSEHOLD | 842,908 | 576.94 | 2
+WI_1 | HOBBIES | 498,678 | 341.33 | 3
+WI_2 | FOODS | 3,932,535 | 2691.67 | 1
+WI_2 | HOUSEHOLD | 1,157,088 | 791.98 | 2
+WI_2 | HOBBIES | 298,636 | 204.41 | 3
+WI_3 | FOODS | 3,574,314 | 2446.48 | 1
+WI_3 | HOUSEHOLD | 961,416 | 658.05 | 2
+WI_3 | HOBBIES | 348,933 | 238.83 | 3
+
+CATEGORY GROWTH CLASSIFICATION
+--------------------------------------------------------------------------------------------------------------
+Category | 2012 Units | 2015 Units | Growth % | Trend
+--------------------------------------------------------------------------------------------------------------
+HOBBIES | 959,837 | 1,390,155 | 44.83 | Growing
+HOUSEHOLD | 2,441,732 | 3,396,801 | 39.11 | Growing
+FOODS | 8,660,268 | 9,013,855 | 4.08 | Growing
+
+FINAL VALIDATION
+--------------------------------------------------------------------------------------------------------------
+Category count is 3: PASS
+Product count is 3,049: PASS
+Store count is 10: PASS
+Total units match: PASS
+Selling days equal 1,461: PASS
+
+ANALYSIS METHODOLOGY AND NOTES
+--------------------------------------------------------------------------------------------------------------
+- Analysis covers complete calendar years 2012 through 2015.
+- Three categories are analyzed: FOODS, HOUSEHOLD and HOBBIES.
+- Category totals aggregate sales across products and stores.
+- Category sales share is calculated against total units sold.
+- Average daily units use distinct selling dates.
+- Year-over-year growth compares each year with the preceding year.
+- Monthly results combine the same calendar month across four years.
+- Store-level category rankings are calculated separately for each store.
+- Growth classification compares 2012 and 2015 total units.
+- Endpoint growth does not prove a continuous trend.
+- Sales volume does not represent revenue or profit.
+- Sales performance does not establish inventory availability or stockout status.
+
+==============================================================================================================
+CATEGORY-LEVEL SALES TRENDS ANALYSIS COMPLETED
+==============================================================================================================

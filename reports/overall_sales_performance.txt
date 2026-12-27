@@ -1,0 +1,23 @@
+STOCKPILOT AI - OVERALL SALES PERFORMANCE
+=======================================================
+
+BUSINESS OVERVIEW
+Total Records: 58327370
+Total Units Sold: 65695409
+Average Units per Record: 1.126322153733316
+Unique Products: 3049
+Unique Stores: 10
+Selling Days: 1913
+Average Daily Units: 34341.562467328804
+
+YEARLY PERFORMANCE
+(2011, 8856585, 337, 26280.67)
+(2012, 12061837, 366, 32955.84)
+(2013, 13135753, 365, 35988.36)
+(2014, 13089776, 365, 35862.4)
+(2015, 13800811, 365, 37810.44)
+(2016, 4750647, 115, 41309.97)
+
+DAILY SALES EXTREMES
+Highest Sales Day: (datetime.date(2016, 3, 6), 57218)
+Lowest Sales Day: (datetime.date(2012, 12, 25), 11)

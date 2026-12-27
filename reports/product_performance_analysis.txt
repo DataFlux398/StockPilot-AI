@@ -1,0 +1,50 @@
+===========================================================================
+STOCKPILOT AI - PRODUCT PERFORMANCE ANALYSIS
+===========================================================================
+
+--- DATASET OVERVIEW ---
+Total Units Sold       : 65,695,409
+Unique Products        : 3,049
+Total Stores           : 10
+
+--- TOP 10 BEST-SELLING PRODUCTS ---
+Product         Category          Units Sold   Stores    Share %
+FOODS_3_090     FOODS              1,002,529       10     1.5260
+FOODS_3_586     FOODS                920,242       10     1.4008
+FOODS_3_252     FOODS                565,299       10     0.8605
+FOODS_3_555     FOODS                491,287       10     0.7478
+FOODS_3_714     FOODS                396,172       10     0.6030
+FOODS_3_587     FOODS                396,119       10     0.6030
+FOODS_3_694     FOODS                390,001       10     0.5937
+FOODS_3_226     FOODS                363,082       10     0.5527
+FOODS_3_202     FOODS                295,689       10     0.4501
+FOODS_3_723     FOODS                284,333       10     0.4328
+
+--- BOTTOM 10 LOWEST-SELLING PRODUCTS ---
+Product         Category          Units Sold   Stores    Share %
+HOUSEHOLD_2_101 HOUSEHOLD                568       10     0.0009
+HOBBIES_2_119   HOBBIES                  660       10     0.0010
+HOUSEHOLD_2_175 HOUSEHOLD                718       10     0.0011
+HOBBIES_2_084   HOBBIES                  746       10     0.0011
+HOUSEHOLD_2_005 HOUSEHOLD                757       10     0.0012
+HOBBIES_2_111   HOBBIES                  770       10     0.0012
+HOUSEHOLD_2_245 HOUSEHOLD                780       10     0.0012
+HOUSEHOLD_2_130 HOUSEHOLD                789       10     0.0012
+HOUSEHOLD_2_307 HOUSEHOLD                796       10     0.0012
+HOBBIES_2_023   HOBBIES                  800       10     0.0012
+
+--- CATEGORY-WISE PERFORMANCE ---
+Category            Products         Units Sold      Share %
+FOODS                  1,437         45,089,939        68.63
+HOUSEHOLD              1,047         14,480,670        22.04
+HOBBIES                  565          6,124,800         9.32
+
+--- KEY FINDINGS ---
+Best-selling product  : FOODS_3_090
+Units sold            : 1,002,529
+Lowest-selling product: HOUSEHOLD_2_101
+Units sold            : 568
+
+===========================================================================
+PRODUCT PERFORMANCE ANALYSIS COMPLETED
+===========================================================================

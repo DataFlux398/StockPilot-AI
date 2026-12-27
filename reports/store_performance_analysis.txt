@@ -1,0 +1,42 @@
+=====================================================================================
+STOCKPILOT AI - STORE PERFORMANCE ANALYSIS
+=====================================================================================
+
+--- DATASET OVERVIEW ---
+Total Units Sold : 65,695,409
+Total Stores     : 10
+Total Selling Days: 1,913
+
+--- STORE-WISE PERFORMANCE ---
+Store        State          Total Units     Days    Avg Daily    Share %
+CA_3         CA              11,188,180    1,913     5,848.50      17.03
+CA_1         CA               7,698,216    1,913     4,024.16      11.72
+TX_2         TX               7,214,384    1,913     3,771.24      10.98
+WI_2         WI               6,544,012    1,913     3,420.81       9.96
+WI_3         WI               6,427,782    1,913     3,360.05       9.78
+TX_3         TX               6,089,330    1,913     3,183.13       9.27
+CA_2         CA               5,685,475    1,913     2,972.02       8.65
+TX_1         TX               5,595,292    1,913     2,924.88       8.52
+WI_1         WI               5,149,062    1,913     2,691.62       7.84
+CA_4         CA               4,103,676    1,913     2,145.15       6.25
+
+--- STATE-WISE PERFORMANCE ---
+State            Stores        Total Units      Avg Daily    Share %
+CA                    4         28,675,547      14,989.83      43.65
+TX                    3         18,899,006       9,879.25      28.77
+WI                    3         18,120,856       9,472.48      27.58
+
+--- KEY FINDINGS ---
+Top-performing store   : CA_3
+State                   : CA
+Total units sold        : 11,188,180
+Average daily units     : 5,848.50
+
+Lowest-performing store : CA_4
+State                   : CA
+Total units sold        : 4,103,676
+Average daily units     : 2,145.15
+
+=====================================================================================
+STORE PERFORMANCE ANALYSIS COMPLETED
+=====================================================================================

@@ -1,0 +1,40 @@
+===============================================================================================
+STOCKPILOT AI - DEPARTMENT PERFORMANCE ANALYSIS
+===============================================================================================
+
+--- DATASET OVERVIEW ---
+Total Units Sold : 65,695,409
+Total Departments: 7
+Total Products   : 3,049
+Total Stores     : 10
+
+--- DEPARTMENT-WISE PERFORMANCE ---
+Department         Category       Products      Units Sold   Stores    Avg Daily    Share %
+FOODS_3            FOODS               823      32,372,076       10    16,922.15      49.28
+HOUSEHOLD_1        HOUSEHOLD           532      11,500,526       10     6,011.78      17.51
+FOODS_2            FOODS               398       7,629,822       10     3,988.41      11.61
+HOBBIES_1          HOBBIES             416       5,596,460       10     2,925.49       8.52
+FOODS_1            FOODS               216       5,088,041       10     2,659.72       7.74
+HOUSEHOLD_2        HOUSEHOLD           515       2,980,144       10     1,557.84       4.54
+HOBBIES_2          HOBBIES             149         528,340       10       276.18       0.80
+
+--- CATEGORY-WISE DEPARTMENT SUMMARY ---
+Category         Departments     Products         Units Sold    Share %
+FOODS                      3        1,437         45,089,939      68.63
+HOUSEHOLD                  2        1,047         14,480,670      22.04
+HOBBIES                    2          565          6,124,800       9.32
+
+--- KEY FINDINGS ---
+Top Department       : FOODS_3
+Category              : FOODS
+Total Units Sold      : 32,372,076
+Sales Contribution    : 49.28%
+
+Lowest Department     : HOBBIES_2
+Category              : HOBBIES
+Total Units Sold      : 528,340
+Sales Contribution    : 0.80%
+
+===============================================================================================
+DEPARTMENT PERFORMANCE ANALYSIS COMPLETED
+===============================================================================================

@@ -1,0 +1,57 @@
+
+===========================================================================
+STOCKPILOT AI - FINAL LIGHTGBM TEST EVALUATION
+===========================================================================
+
+MODEL
+LightGBM Regressor
+Best iteration: 124
+
+TEST PERIOD
+Start: 2015-10-01
+End  : 2016-04-24
+
+DATA SUMMARY
+Expected rows: 6,311,430
+Predicted rows: 6,311,430
+Actual units: 8,239,296
+Predicted units: 8,173,864
+Batches: 8
+
+SAME TEST PERIOD MODEL COMPARISON
+
+Metric          Baseline          LightGBM
+MAE             1.210375       0.948210
+RMSE            2.926310       2.017935
+WAPE            92.716647%      72.634354%
+MAPE            85.973632%      56.562834%
+
+RELATIVE WAPE IMPROVEMENT
+21.6599%
+
+LIGHTGBM TEST METRICS
+MAE  : 0.948210
+RMSE : 2.017935
+WAPE : 72.634354%
+MAPE : 56.562834%
+
+BATCH PERFORMANCE
+
+Batch 1: 2015-10-01 to 2015-10-28 | Rows: 853,720 | MAE: 0.949379 | WAPE: 71.602561%
+Batch 2: 2015-10-29 to 2015-11-25 | Rows: 853,720 | MAE: 0.930040 | WAPE: 73.843155%
+Batch 3: 2015-11-26 to 2015-12-23 | Rows: 853,720 | MAE: 0.915688 | WAPE: 75.719387%
+Batch 4: 2015-12-24 to 2016-01-20 | Rows: 853,720 | MAE: 0.937298 | WAPE: 77.443551%
+Batch 5: 2016-01-21 to 2016-02-17 | Rows: 853,720 | MAE: 0.955759 | WAPE: 70.919681%
+Batch 6: 2016-02-18 to 2016-03-16 | Rows: 853,720 | MAE: 0.968228 | WAPE: 70.279739%
+Batch 7: 2016-03-17 to 2016-04-13 | Rows: 853,720 | MAE: 0.972699 | WAPE: 70.664263%
+Batch 8: 2016-04-14 to 2016-04-24 | Rows: 335,390 | MAE: 0.969533 | WAPE: 69.989755%
+
+VALIDATION CHECKS
+
+All test rows predicted: PASS
+Baseline row count matches: PASS
+Actual units preserved: PASS
+Prediction output exists: PASS
+All batches completed: PASS
+
+OVERALL STATUS: ALL CHECKS PASSED

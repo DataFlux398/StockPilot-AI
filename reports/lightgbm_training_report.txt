@@ -1,0 +1,43 @@
+
+===========================================================================
+STOCKPILOT AI - LIGHTGBM TRAINING REPORT
+===========================================================================
+
+MODEL
+LightGBM Regressor
+
+TRAINING CONFIGURATION
+Available training rows : 45,582,550
+Training sample rows    : 2,000,000
+Validation rows         : 5,579,670
+Features                : 14
+Best iteration          : 124
+
+VALIDATION METRICS
+MAE  : 0.914501
+RMSE : 2.024279
+WAPE : 72.096888%
+MAPE : 56.557260%
+
+FEATURE IMPORTANCE
+        feature  importance
+          lag_1         629
+ rolling_mean_7         520
+rolling_mean_28         377
+         lag_28         342
+          lag_7         306
+         lag_14         286
+     sell_price         279
+   day_of_month         266
+    day_of_week         214
+     is_weekend         181
+   week_of_year         154
+ rolling_std_28         124
+          month          36
+        quarter           6
+
+MODEL FILE
+D:\StockPilot-AI\models\lightgbm_demand_forecasting.pkl
+
+STATUS
+TRAINING COMPLETED

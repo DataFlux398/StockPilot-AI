@@ -1,0 +1,13 @@
+
+pandas
+numpy
+pyarrow
+duckdb
+lightgbm
+scikit-learn
+joblib
+matplotlib
+seaborn
+plotly
+streamlit
+jupyter

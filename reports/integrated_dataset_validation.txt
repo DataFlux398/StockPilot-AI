@@ -1,0 +1,28 @@
+STOCKPILOT AI - INTEGRATED DATASET VALIDATION
+==================================================
+
+Total Rows: 58327370
+Total Units Sold: 65695409
+First Date: 2011-01-29
+Last Date: 2016-04-24
+Product-Store Combinations: 30490
+Unique Products: 3049
+Unique Stores: 10
+Unique Sales Days: 1913
+Missing Prices: 12299413
+Positive Sales Without Price: 0
+Duplicate Keys: 0
+
+VALIDATION RESULTS
+Total Rows: PASS
+Total Units: PASS
+First Date: PASS
+Last Date: PASS
+Product-Store Combinations: PASS
+Unique Products: PASS
+Unique Stores: PASS
+Unique Sales Days: PASS
+Positive Sales Without Price: PASS
+Duplicate Keys: PASS
+
+Overall Status: PASSED

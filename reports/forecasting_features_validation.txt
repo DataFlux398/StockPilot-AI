@@ -1,0 +1,32 @@
+STOCKPILOT AI - FORECASTING FEATURE VALIDATION
+============================================================
+
+Total records: 58,327,370
+Total units: 65,695,409
+Products: 3,049
+Stores: 10
+Dates: 1,913
+First date: 2011-01-29
+Last date: 2016-04-24
+
+Lag 1 available: 58,296,880
+Lag 7 available: 58,113,940
+Lag 14 available: 57,900,510
+Lag 28 available: 57,473,650
+Rolling 7 available: 58,113,940
+Rolling 28 available: 57,473,650
+Rolling std available: 57,473,650
+
+Record count preserved: PASS
+Sales total preserved: PASS
+Product count preserved: PASS
+Store count preserved: PASS
+Date count preserved: PASS
+Date range preserved: PASS
+Lag 1 completeness: PASS
+Lag 7 completeness: PASS
+Lag 14 completeness: PASS
+Lag 28 completeness: PASS
+Rolling 7 completeness: PASS
+Rolling 28 completeness: PASS
+Rolling std completeness: PASS
